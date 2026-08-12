@@ -2,8 +2,8 @@ name: Keep Observer Render awake
 
 on:
   schedule:
-    # 09:00-09:25 IST, Monday-Friday.
-    - cron: "30-55/5 3 * * 1-5"
+    # 08:45-09:25 IST, Monday-Friday (pre-warm before discovery).
+    - cron: "15-55/5 3 * * 1-5"
     # 09:30-15:25 IST, Monday-Friday.
     - cron: "*/5 4-9 * * 1-5"
     # 15:30-16:00 IST, Monday-Friday.
